@@ -229,3 +229,54 @@
   buildDots();
   restart();
 })();
+
+
+
+
+
+/* Prototype 02 · Enquiry section (refined): UI state only.
+   Validation and submit stay in assets/js/main.js. */
+(function () {
+  'use strict';
+  var root = document.querySelector('.enquiry--refined');
+  if (!root) return;
+
+  root.querySelectorAll('select').forEach(function (sel) {
+    function sync() { sel.classList.toggle('is-filled', !!sel.value); }
+    sel.addEventListener('change', sync); sync();
+  });
+
+  /* Tick on completed contact fields */
+  var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  root.querySelectorAll('#f-name, #f-email, #f-phone').forEach(function (el) {
+    function ok() { var v = el.value.trim(); return el.type === 'email' ? emailRe.test(v) : el.type === 'tel' ? v.replace(/\D/g, '').length >= 7 : v.length > 1; }
+    function sync() { el.closest('.field').classList.toggle('is-done', ok()); }
+    el.addEventListener('input', sync); el.addEventListener('blur', sync);
+  });
+  var again0 = root.querySelector('[data-form-reset]');
+  if (again0) again0.addEventListener('click', function () { root.querySelectorAll('.field.is-done').forEach(function (f) { f.classList.remove('is-done'); }); });
+
+  var ms = root.querySelector('[data-enq4-ms]');
+  if (ms) {
+    var value = ms.querySelector('[data-enq4-ms-value]');
+    var count = ms.querySelector('[data-enq2-count]');
+    var boxes = ms.querySelectorAll('input[type="checkbox"]');
+    function update() {
+      var picked = [];
+      boxes.forEach(function (b) { if (b.checked) picked.push(b.closest('label').querySelector('.enq4-ms__text').textContent); });
+      value.textContent = picked.length ? picked.join(', ') : 'Select services';
+      ms.classList.toggle('has-value', picked.length > 0);
+      count.textContent = picked.length; count.hidden = picked.length === 0;
+    }
+    boxes.forEach(function (b) { b.addEventListener('change', update); });
+    ms.querySelector('[data-enq4-ms-clear]').addEventListener('click', function () { boxes.forEach(function (b) { b.checked = false; }); update(); });
+    ms.querySelector('[data-enq4-ms-done]').addEventListener('click', function () { ms.open = false; ms.querySelector('summary').focus(); });
+    document.addEventListener('click', function (e) { if (ms.open && !ms.contains(e.target)) ms.open = false; });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && ms.open) { ms.open = false; ms.querySelector('summary').focus(); } });
+    var form = root.querySelector('[data-form]');
+    if (form) form.addEventListener('reset', function () { setTimeout(update, 0); });
+    var again = root.querySelector('[data-form-reset]');
+    if (again) again.addEventListener('click', function () { setTimeout(function () { update(); root.querySelectorAll('select').forEach(function (s) { s.classList.remove('is-filled'); }); }, 0); });
+    update();
+  }
+})();

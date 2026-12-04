@@ -692,45 +692,59 @@
       </div>
     </section>
 
-    <!-- Enquiry -->
-    <section class="enquiry" id="enquire">
-      <div class="enquiry__banner">
-        <img class="enquiry__bg" src="assets/images/hero/hero-floral-aisle.jpg" alt="Floral wedding arch and flower-lined aisle set against the hills" loading="lazy">
-        <div class="container enquiry__head" data-reveal="">
-          <p class="kicker kicker--light kicker--center">Wedding Enquiry</p>
-          <h2>Let's Begin Your Wedding Story.</h2>
-          <p>Share a few details and a planner will be in touch to arrange a private consultation, in person or by video call.</p>
-        </div>
-      </div>
+    <section class="enquiry enquiry--refined" id="enquire" data-screen-label="Enquiry">
       <div class="container">
-        <div class="enquiry__card form-card" data-reveal="">
-          <form class="enquiry-form" novalidate="" data-form="">
-            <div class="row g-3 g-md-4">
-
-                    <div class="col-12 col-md-6 field">
+        <div class="enq4" data-reveal="">
+          <aside class="enq4-side">
+            <p class="enq4-kicker">Wedding Enquiry</p>
+            <h2 class="enq4-title">Let's Begin Your Wedding Story.</h2>
+            <p class="enq4-lead">Share a few details and a planner will be in touch to arrange a private consultation, in person or by video call.</p>
+            <ol class="enq4-steps">
+              <li><span>01</span><div><strong>Share your details</strong><small>Two minutes, nothing is final.</small></div></li>
+              <li><span>02</span><div><strong>A planner calls you</strong><small>Within two working days.</small></div></li>
+              <li><span>03</span><div><strong>Private consultation</strong><small>In person or by video call.</small></div></li>
+            </ol>
+            <figure class="enq4-photo"><figcaption><i class="fa-solid fa-star" aria-hidden="true"></i> Destination weddings across India &amp; abroad</figcaption><img src="../assets/images/hero/hero-floral-aisle.jpg" alt="Floral wedding arch and flower-lined aisle set against the hills" loading="lazy"></figure>
+            <ul class="enq4-contact">
+              <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+919000000000">+91 90000 00000</a></li>
+              <li><i class="fa-regular fa-envelope" aria-hidden="true"></i><a href="mailto:hello@example.com">hello@example.com</a></li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Lake Palace Road, Udaipur</span></li>
+            </ul>
+          </aside>
+          <div class="enq4-main">
+            <form class="enquiry-form" novalidate="" data-form="">
+              <div class="enq4-form-head">
+                <div>
+                  <h3>Request a Consultation</h3>
+                  <p>Name, email and phone are all we need to begin.</p>
+                </div>
+              </div>
+              <div class="row enq4-grid">
+<div class="col-12 enq4-group"><span>01</span>Your details</div>
+<div class="col-12 field">
                     <label for="f-name">Full Name</label>
-                    <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your full name">
+                    <span class="enq4-control"><i class="fa-regular fa-user" aria-hidden="true"></i><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your full name"></span>
                     <span class="field__error" aria-live="polite"></span>
                     </div>
-                    <div class="col-12 col-md-6 field">
+<div class="col-12 col-md-6 field">
                     <label for="f-email">Email Address</label>
-                    <input id="f-email" name="email" type="email" autocomplete="email" placeholder="name@email.com">
+                    <span class="enq4-control"><i class="fa-regular fa-envelope" aria-hidden="true"></i><input id="f-email" name="email" type="email" autocomplete="email" placeholder="name@email.com"></span>
                     <span class="field__error" aria-live="polite"></span>
                     </div>
-                    <div class="col-12 col-md-6 field">
+<div class="col-12 col-md-6 field">
                     <label for="f-phone">Phone Number</label>
-                    <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 00000 00000">
+                    <span class="enq4-control"><i class="fa-solid fa-phone" aria-hidden="true"></i><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 00000 00000"></span>
                     <span class="field__error" aria-live="polite"></span>
                     </div>
-
-                    <div class="col-12 col-md-6 field">
+<div class="col-12 enq4-group"><span>02</span>The celebration</div>
+<div class="col-12 col-md-6 field">
                     <label for="f-date">Wedding Date</label>
-                    <input id="f-date" name="date" type="date">
+                    <span class="enq4-control"><i class="fa-regular fa-calendar" aria-hidden="true"></i><input id="f-date" name="date" type="date"></span>
                     <span class="field__error" aria-live="polite"></span>
                     </div>
-                    <div class="col-12 col-md-6 field">
+<div class="col-12 col-md-6 field">
                     <label for="f-dest">Wedding Destination</label>
-                    <select id="f-dest" name="destination">
+                    <span class="enq4-control"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><select id="f-dest" name="destination">
                     <option value="">Select</option>
                     <option>Udaipur</option>
                     <option>Jaipur</option>
@@ -740,24 +754,24 @@
                     <option>Jaisalmer</option>
                     <option>Overseas</option>
                     <option>Not decided yet</option>
-                    </select>
+                    </select></span>
                     <span class="field__error" aria-live="polite"></span>
                     </div>
-                    <div class="col-12 col-md-6 field">
+<div class="col-12 col-md-6 field">
                     <label for="f-guests">Expected Guests</label>
-                    <select id="f-guests" name="guests">
+                    <span class="enq4-control"><i class="fa-solid fa-users" aria-hidden="true"></i><select id="f-guests" name="guests">
                     <option value="">Select</option>
                     <option>Under 100</option>
                     <option>100 – 250</option>
                     <option>250 – 500</option>
                     <option>500 – 1,000</option>
                     <option>1,000+</option>
-                    </select>
+                    </select></span>
                     <span class="field__error" aria-live="polite"></span>
                     </div>
-                    <div class="col-12 col-md-6 field">
+<div class="col-12 col-md-6 field">
                     <label for="f-budget">Estimated Budget</label>
-                    <select id="f-budget" name="budget">
+                    <span class="enq4-control"><i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i><select id="f-budget" name="budget">
                     <option value="">Select</option>
                     <option>Under ₹50 lakh</option>
                     <option>₹50 lakh – ₹1 crore</option>
@@ -765,47 +779,50 @@
                     <option>₹3 – 5 crore</option>
                     <option>₹5 crore+</option>
                     <option>Prefer to discuss</option>
-                    </select>
+                    </select></span>
                     </div>
-
-                    <fieldset class="col-12 field">
-                    <legend>Wedding Services Required</legend>
-                    <div class="chips">
-                    <label class="chip"><input type="checkbox" name="services" value="Full Planning"><span>Full Planning</span></label>
-                    <label class="chip"><input type="checkbox" name="services" value="Destination Management"><span>Destination Management</span></label>
-                    <label class="chip"><input type="checkbox" name="services" value="Décor &amp; Styling"><span>Décor &amp; Styling</span></label>
-                    <label class="chip"><input type="checkbox" name="services" value="Event Management"><span>Event Management</span></label>
-                    <label class="chip"><input type="checkbox" name="services" value="Hospitality &amp; Logistics"><span>Hospitality &amp; Logistics</span></label>
-                    <label class="chip"><input type="checkbox" name="services" value="Entertainment"><span>Entertainment</span></label>
-                    <label class="chip"><input type="checkbox" name="services" value="Coordination"><span>Coordination</span></label>
-                    <label class="chip"><input type="checkbox" name="services" value="Photography &amp; Film"><span>Photography &amp; Film</span></label>
+<div class="col-12 enq4-group"><span>03</span>Your wishes</div>
+<div class="col-12 field">
+                  <span class="enq4-flabel" id="svc-label">Wedding Services Required</span>
+                  <details class="enq4-ms" data-enq4-ms>
+                    <summary aria-labelledby="svc-label svc-value"><span id="svc-value" data-enq4-ms-value>Select services</span><span class="enq2-count" data-enq2-count hidden></span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                    <div class="enq4-ms__panel">
+                      <div class="enq4-ms__grid">
+                        <label class="enq4-ms__opt"><input type="checkbox" name="services" value="Full Planning"><span class="enq4-ms__box" aria-hidden="true"><i class="fa-solid fa-check"></i></span><span class="enq4-ms__text">Full Planning</span></label>
+                        <label class="enq4-ms__opt"><input type="checkbox" name="services" value="Destination Management"><span class="enq4-ms__box" aria-hidden="true"><i class="fa-solid fa-check"></i></span><span class="enq4-ms__text">Destination Management</span></label>
+                        <label class="enq4-ms__opt"><input type="checkbox" name="services" value="Décor &amp; Styling"><span class="enq4-ms__box" aria-hidden="true"><i class="fa-solid fa-check"></i></span><span class="enq4-ms__text">Décor &amp; Styling</span></label>
+                        <label class="enq4-ms__opt"><input type="checkbox" name="services" value="Event Management"><span class="enq4-ms__box" aria-hidden="true"><i class="fa-solid fa-check"></i></span><span class="enq4-ms__text">Event Management</span></label>
+                        <label class="enq4-ms__opt"><input type="checkbox" name="services" value="Hospitality &amp; Logistics"><span class="enq4-ms__box" aria-hidden="true"><i class="fa-solid fa-check"></i></span><span class="enq4-ms__text">Hospitality &amp; Logistics</span></label>
+                        <label class="enq4-ms__opt"><input type="checkbox" name="services" value="Entertainment"><span class="enq4-ms__box" aria-hidden="true"><i class="fa-solid fa-check"></i></span><span class="enq4-ms__text">Entertainment</span></label>
+                        <label class="enq4-ms__opt"><input type="checkbox" name="services" value="Coordination"><span class="enq4-ms__box" aria-hidden="true"><i class="fa-solid fa-check"></i></span><span class="enq4-ms__text">Coordination</span></label>
+                        <label class="enq4-ms__opt"><input type="checkbox" name="services" value="Photography &amp; Film"><span class="enq4-ms__box" aria-hidden="true"><i class="fa-solid fa-check"></i></span><span class="enq4-ms__text">Photography &amp; Film</span></label>
+                      </div>
+                      <div class="enq4-ms__foot"><button type="button" data-enq4-ms-clear>Clear</button><button type="button" class="is-primary" data-enq4-ms-done>Done</button></div>
                     </div>
-                    </fieldset>
-                    <div class="col-12 field">
+                  </details>
+                </div>
+<div class="col-12 field">
                     <label for="f-details">Additional Details</label>
                     <textarea id="f-details" name="details" rows="4" placeholder="Events planned, traditions, venues you love…"></textarea>
                     </div>
-            </div>
-            <div class="form-foot">
-              <span class="form-note">Prototype form. Submissions are not sent.</span>
-              <button class="btn-pill btn-pill--emerald" type="submit">Request a Consultation <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></button>
-            </div>
-          </form>
-          <div class="form-success" role="status" hidden="" data-form-success="">
-          <span class="form-success__icon"><i class="fa-solid fa-check" aria-hidden="true"></i></span>
+              </div>
+              <div class="enq4-foot">
+                <span class="form-note">Prototype form. Submissions are not sent.</span>
+                <button class="enq4-submit" type="submit">Request a Consultation <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></button>
+              </div>
+            </form>
+            <div class="form-success" role="status" hidden="" data-form-success="">
+          <span class="form-success__icon" aria-hidden="true"><i class="fa-solid fa-check" aria-hidden="true"></i></span>
           <h3>Thank you, <span data-first-name="">there</span>.</h3>
           <p>Your enquiry has been captured in this prototype. In the live site, a planner would reply within the studio's stated response time.</p>
           <p class="form-success__note">Prototype only: no data has been sent. Connect a form backend before launch.</p>
           <button class="link-arrow" type="button" data-form-reset="">Send another enquiry</button>
           </div>
+          </div>
         </div>
-        <ul class="contact-list enquiry__contact">
-          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><span><small>Call</small><a href="tel:+919000000000">+91 90000 00000</a></span></li>
-          <li><i class="fa-regular fa-envelope" aria-hidden="true"></i><span><small>Email</small><a href="mailto:hello@example.com">hello@example.com</a></span></li>
-          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span><small>Studio</small>Lake Palace Road, Udaipur, Rajasthan 313001</span></li>
-        </ul>
       </div>
     </section>
+
 
   </main>
 
